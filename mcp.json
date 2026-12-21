@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "paperplot": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "scientific-figure-three-line-table-paperplot-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

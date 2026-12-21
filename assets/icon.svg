@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="ppBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="ppCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#ppBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <rect x="44" y="44" width="168" height="168" rx="14" fill="url(#ppCard)"/>
+  <!-- 上半是带误差棒的柱状图，下半是三线表 -->
+  <path d="M66 62v66h126" fill="none" stroke="#1E293B" stroke-width="5"/>
+  <rect x="80" y="100" width="22" height="26" fill="#0072B2"/>
+  <rect x="116" y="86" width="22" height="40" fill="#E69F00"/>
+  <rect x="152" y="74" width="22" height="52" fill="#009E73"/>
+  <path d="M91 92v16M85 92h12M127 77v18M121 77h12M163 65v18M157 65h12" fill="none" stroke="#1E293B" stroke-width="4"/>
+  <path d="M64 146h128" stroke="#1E293B" stroke-width="7"/>
+  <path d="M64 165h128" stroke="#1E293B" stroke-width="3.5"/>
+  <path d="M64 200h128" stroke="#1E293B" stroke-width="7"/>
+  <path d="M72 182.500h22M112 182.500h22M152 182.500h30" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+</svg>

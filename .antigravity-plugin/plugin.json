@@ -1,0 +1,47 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "paperplot",
+  "displayName": "Journal Figure & Three-Line Table · PaperPlot",
+  "version": "0.1.0",
+  "description": "Journal figure and three-line table maker: scientific plots for a thesis or paper from Excel or CSV data (bar chart with error bars, line chart, scatter plot, box plot, heatmap) and Word or LaTeX tables, exact in cm. PDF, TIFF, SVG.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use PaperPlot in the current workspace",
+    "Run PaperPlot on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/paperplot.html",
+  "repository": "https://github.com/gifts1912/scientific-figure-three-line-table-paperplot",
+  "license": "MIT",
+  "keywords": [
+    "论文作图",
+    "三线表",
+    "论文图表",
+    "科研绘图",
+    "论文插图",
+    "sci作图",
+    "科研作图",
+    "误差棒",
+    "柱状图",
+    "折线图",
+    "散点图",
+    "箱线图",
+    "热力图",
+    "journal figure",
+    "three-line table",
+    "scientific figure",
+    "figure",
+    "table",
+    "scientific plot",
+    "thesis figure",
+    "bar chart",
+    "error bar",
+    "box plot",
+    "heatmap",
+    "booktabs"
+  ]
+}

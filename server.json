@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/paperplot",
+  "title": "Journal Figure & Three-Line Table · PaperPlot",
+  "description": "Turn Excel or CSV data into journal-ready figures and three-line Word tables.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/paperplot.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/paperplot.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/scientific-figure-three-line-table-paperplot",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "scientific-figure-three-line-table-paperplot-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
