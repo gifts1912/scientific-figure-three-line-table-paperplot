@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-22)
+
+- Signing in to Pro now works where the home folder cannot be written, such as inside a sandboxed agent. The sign-in is kept in a temporary folder or in memory instead, and the panel says that you may need to sign in again later.
+
 ## 0.1.0 (2026-12-21)
 
 - First version. Figures: grouped and stacked bar charts with error bars, line charts, scatter plots with a linear fit, box plots and heatmaps, following thesis, Chinese journal, IEEE, Nature and Elsevier specifications; export to SVG, PDF, PNG, TIFF and Word.
