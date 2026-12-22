@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/paperplot",
   "title": "Journal Figure & Three-Line Table · PaperPlot",
   "description": "Turn Excel or CSV data into journal-ready figures and three-line Word tables.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/paperplot.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "scientific-figure-three-line-table-paperplot-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
