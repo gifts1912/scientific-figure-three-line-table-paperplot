@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "scientific-figure-three-line-table-paperplot-mcp@0.1.2",
+        "scientific-figure-three-line-table-paperplot-mcp@0.1.3",
         "mcp"
       ]
     }
