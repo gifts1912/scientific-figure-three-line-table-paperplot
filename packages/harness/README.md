@@ -16,3 +16,5 @@ Journal figure and three-line table maker: scientific plots for a thesis or pape
 Drawing, previews, checks, watermarked drafts and every export of the built-in examples are free. Exporting your own final figures and tables needs Pro (one-time purchase). Digital product: no change-of-mind refunds after payment, except where required by law.
 
 https://zhiyuanv.com/paperplot.html
+
+To open it without a file, click “+” in the right sidebar and pick the **PaperPlot** card.
