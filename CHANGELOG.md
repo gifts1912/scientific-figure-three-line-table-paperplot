@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 (2026-12-29)
+
+- Break line plots at missing observations and keep each series aligned to its original sampling positions.
+
 ## 0.1.8 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
