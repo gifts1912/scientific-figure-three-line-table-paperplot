@@ -2,7 +2,7 @@
 
 Journal figure and three-line table maker: scientific plots for a thesis or paper from Excel or CSV data (bar chart with error bars, line chart, scatter plot, box plot, heatmap) and Word or LaTeX tables, exact in cm. PDF, TIFF, SVG.
 
-![Grouped bar chart and three-line table made with PaperPlot](packages/harness/screenshots/01-figure-zh.png)
+![From grouped bars to a format check and a three-line table](https://www.zhiyuanv.com/gifs/demo-paperplot-en.gif)
 
 ## Features
 
