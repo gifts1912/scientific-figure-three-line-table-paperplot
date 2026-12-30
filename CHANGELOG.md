@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 (2026-12-30)
+
+- Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
+
 ## 0.1.9 (2026-12-29)
 
 - Break line plots at missing observations and keep each series aligned to its original sampling positions.
