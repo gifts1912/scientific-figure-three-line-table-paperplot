@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.15 — 2026-12-31
+
+从 DeepSeek Harness 左侧栏直接打开 PaperPlot，在主区域使用，点“返回对话”即可回到会话。原来的右侧栏入口继续保留。
+
+Open PaperPlot from the DeepSeek Harness left sidebar and return to chat from the main panel. The right sidebar remains available.
+
 ## 0.1.14 — 2026-12-31
 
 改进图表检查和自动调整，识别文字重叠、过密和裁切等问题。修复后仍有异常时，可用对应数据复现。候选图预览不计入正式任务，检查不额外调用视觉模型。
