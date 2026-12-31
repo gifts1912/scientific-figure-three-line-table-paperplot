@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.13 — 2026-12-31
+
+从原始数据推荐多种图表，允许选择研究指标和比较分组。改善列顺序变化时的推荐稳定性和误差列识别。在 DeepSeek Harness 重建同一面板后接续已保存的作品，并显示字体替代和轴标题提示。
+
+Compare chart suggestions from raw data and choose the measure and grouping field. Recommendations stay consistent when columns move, with improved matching of error columns. Rebuilt DeepSeek Harness panels reopen saved work. The editor now flags font substitutions and helps complete axis titles.
+
 ## 0.1.12 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
