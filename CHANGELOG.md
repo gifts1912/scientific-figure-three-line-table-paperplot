@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.14 — 2026-12-31
+
+改进图表检查和自动调整，识别文字重叠、过密和裁切等问题。修复后仍有异常时，可用对应数据复现。候选图预览不计入正式任务，检查不额外调用视觉模型。
+
+只有你同意自动上传异常样本后，插件才会在处理出错或自动调整后仍有图表异常时上传符合条件的样本。样本包括当前任务的完整数据表和图表配置，不上传原始工作簿。样本内容未经脱敏，采用加密传输和保存，仅用于排查问题和改进产品，最长保留 30 天。请仅在有权分享时开启，可随时在隐私设置中关闭。
+
+Improved chart checks and automatic layout fixes for overlapping, crowded or clipped labels. Candidate previews are excluded from task counts. With permission, processing errors or unresolved chart issues can send the task table and settings for troubleshooting. The original workbook stays on your device. Sample contents are not redacted. Encrypted samples are kept for up to 30 days. You can turn sharing off in privacy settings.
+
 ## 0.1.13 — 2026-12-31
 
 从原始数据推荐多种图表，允许选择研究指标和比较分组。改善列顺序变化时的推荐稳定性和误差列识别。在 DeepSeek Harness 重建同一面板后接续已保存的作品，并显示字体替代和轴标题提示。
